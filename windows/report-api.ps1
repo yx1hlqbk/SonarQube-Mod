@@ -4,7 +4,7 @@
     [string]$ProjectKey = "",
     [string]$ProjectName = "",
     [string]$HostUrl = "http://localhost:9000",
-    [string]$SonarHome = "D:\sonar"
+    [string]$SonarHome = "D:\SonarQube"
 )
 
 # 透過 SonarQube REST API 取資料，自組 HTML 報告，再用 LibreOffice 容器轉 PDF。

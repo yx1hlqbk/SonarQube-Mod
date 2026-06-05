@@ -1,3 +1,6 @@
+# 固定 compose 專案名，volume 與容器不隨資料夾名稱改變（搬資料夾也沿用同一份資料）
+name: sonar
+
 services:
   sonarqube:
     image: sonarqube:26.6.0.123539-community
