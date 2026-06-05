@@ -1,0 +1,5 @@
+.sonar-token
+.scannerwork/
+report.pdf
+report.html
+report-extracted/
